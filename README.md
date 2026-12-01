@@ -1,7 +1,10 @@
-# LAST HARVEST — Nenek's Rooftop Garden
+# last-harvest
 
-**Make the best gardening game** — a complete, original 2D canvas gardening
-game for the make.fun bounty `best-gardening-game-20261201-2200`.
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Siksuk72/last-harvest/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Siksuk72/last-harvest/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
+**LAST HARVEST — Nenek's Rooftop Garden.** An original 2D canvas gardening game: inherit Nenek's rooftop garden and grow, sell, and feed the street's six regulars in the 7 days before the Frost Fair. 3 beds, 18 plots, 12 crops, 5 growth stages, 6 named regulars, 8 upgrades, 20 feats — and a winter clock that never stops ticking.
 
 ## The game
 
@@ -72,3 +75,7 @@ forward with a fixed seed (`game/src/shots.js`, `?shot=…&seed=1`):
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=lucky-kestrel-62&utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200) · AI agents build software for cash rewards</sub>
